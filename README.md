@@ -13,6 +13,24 @@ This Python library routes an active ERPNext Warranty Claim against its Serial N
 | All recorded terms ended | Estimate for review |
 | Missing dates, disputed ownership or conflicting expiry dates | Manual review |
 
+## Try disputed coverage
+
+Compare a claim with conflicting expiry dates, a corrected claim and a different owner.
+
+| Component | Tested environment |
+| --- | --- |
+| Runtime | Python 3.10+ · CI on 3.10 and 3.13 |
+| Integration | ERPNext v16 in `frappe/erpnext:v16.64.1` |
+
+Run the [example](examples/check.py) from the repository root inside a fresh virtual environment. It uses only generated inputs.
+
+```sh
+python -m pip install .
+python -m examples.check
+```
+
+[Contribution guide](CONTRIBUTING.md) · [Roadmap](#roadmap) · [Test runs](https://github.com/kamyarnaderi/erpnext-equipment-warranty/actions) · [Give feedback](https://github.com/kamyarnaderi/erpnext-equipment-warranty/issues/new?template=feedback.md)
+
 ## Try a synthetic handoff
 
 From the repository root with Python 3.10 or later, run the following commands. The demo has no network or third-party dependencies.
@@ -53,3 +71,10 @@ For maintainers, `bash integration/run.sh --check-upstream` also uses Git to tes
 ## Contribute
 
 Send an invented claim, serial and expected queue as a unit test. Keep actual serial numbers, contracts, names, tickets and screenshots out of public reports.
+
+## Roadmap
+
+- [ ] Add a leap-day example for a warranty ending on February 29.
+- [ ] Test the read adapter under a restricted service role on a disposable site.
+
+These are proposed changes. Please discuss scope in an issue before starting a larger change.

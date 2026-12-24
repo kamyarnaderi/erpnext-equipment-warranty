@@ -16,3 +16,9 @@
 !/.github/workflows/
 !/.github/workflows/tests.yml
 !/integration/regression.py
+
+!/CONTRIBUTING.md
+!/examples/
+!/examples/check.py
+!/.github/ISSUE_TEMPLATE/
+!/.github/ISSUE_TEMPLATE/feedback.md
